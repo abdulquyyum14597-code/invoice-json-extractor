@@ -5,4 +5,5 @@ datasets
 accelerate
 huggingface_hub
 pillow
-optimum[onnxruntime]
+onnxruntime
+onnxscript
